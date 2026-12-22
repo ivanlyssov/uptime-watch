@@ -13,3 +13,4 @@ https://studio.forevent.kz/
 https://orda.lyssovai.com/
 https://vystrel.lyssovai.com/
 https://control.lyssovai.com/health
+https://app-api.lvldoner.kz/health
